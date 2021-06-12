@@ -1,9 +1,8 @@
 ### NW term project Team 10
 ***
 
-### Simple Online Messenger (Using the Java)
-<iframe width="912" height="483" src="https://www.youtube.com/embed/T8ZiF5NSy9U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-<br>
+### Simple Online Messenger (Using the Java) <br>
+<iframe width="912" height="483" src="https://www.youtube.com/embed/T8ZiF5NSy9U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
 ***
 
 ## Contents
