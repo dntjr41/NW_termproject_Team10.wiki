@@ -32,12 +32,10 @@ https://user-images.githubusercontent.com/67234937/121769398-52d69d00-cb9e-11eb-
 <br>
 
 ***
-2. Login
+2. Login <br>
 Login Success <br>
-<img width="291" alt="2" src="https://user-images.githubusercontent.com/67234937/121769469-bcef4200-cb9e-11eb-8781-bfdf0a059709.PNG">
-<br>
+<img width="291" alt="2" src="https://user-images.githubusercontent.com/67234937/121769469-bcef4200-cb9e-11eb-8781-bfdf0a059709.PNG"> <br>
 https://user-images.githubusercontent.com/67234937/121770013-cb8b2880-cba1-11eb-89bf-9f252a44169b.mp4
-<br>
 
 Login Fail <br>
 https://user-images.githubusercontent.com/67234937/121769502-de502e00-cb9e-11eb-9eb5-ff4b2773bf13.mp4
